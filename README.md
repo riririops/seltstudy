@@ -1,11 +1,16 @@
 # seltstudy (Self Study Reservation)
 
-軽量な自習室予約アプリケーションです。ローカルの XAMPP 上で動作するシンプルな PHP + PDO (MySQL) 構成を想定しています。
+軽量な自習室予約アプリケーションです。ローカルの XAMPP 上で動作するシンプルな PHP + PDO (MySQL) 構成を想定しています。  
+
+---  
+
 
 ## 概要
 - ユーザーがログインして席を予約できます。
 - 予約は日付単位と時間帯（start/end）どちらも扱えるように実装済みです（DB スキーマによって挙動が切り替わります）。
-- Bootstrap を利用してフロントエンドの見た目を整えています（CDN を使用）。
+- Bootstrap を利用してフロントエンドの見た目を整えています（CDN を使用）。  
+
+---  
 
 ## 目次
 - 要件
@@ -43,18 +48,16 @@
 - `public/src/views/` — 共通のヘッダー/フッターやビュー
 - `public/css/style.css` — 追加のカスタム CSS
 - `config/db.php` — DB 接続設定
-- `auth_check.php`, `public/src/helpers/auth.php` — ログインチェッカー等
+- `auth_check.php`, `public/src/helpers/auth.php` — ログインチェッカー等  
 
-## よくある問題と対処
-- 「Unknown column 'start'」など SQL エラーが出る場合:
-  - DB に `start` / `end` カラムが存在するか確認してください。存在しない場合は上の ALTER 文で追加するか、日付ベース運用に合わせてください。
-- 予約後に一覧が空のまま戻る／時間が `1970/01/01` のように出る:
-  - これは日時が正しく保存されていない（NULL や空文字が入っている）ケースが考えられます。フォームの `start`/`end` が送信されているか、Network タブで Form Data を確認してください。
+---  
 
 ## 開発メモ / 変更履歴
 - ヘッダーとフッターに Bootstrap を導入し、`public/css/style.css` で一部上書きしています。
 - ビュー（ログイン、席一覧、予約フォーム、予約一覧）を Bootstrap ベースで修正しました。
-- 予約処理は `reserve.php` と `public/src/controllers/ReservationController.php` の両方で時間帯・日付の両対応をしています（移行期間を想定）。
+- 予約処理は `reserve.php` と `public/src/controllers/ReservationController.php` の両方で時間帯・日付の両対応をしています（移行期間を想定）。  
+
+---  
 
 ## 今後の展望  
 
