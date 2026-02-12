@@ -22,6 +22,9 @@
 - MySQL（MariaDB）
 - XAMPP（ローカルで簡単に試す場合）
 
+---  
+
+
 ## インストール / 起動（ローカル XAMPP での手順）
 1. このリポジトリを `htdocs/seltstudy` として配置します。
 2. XAMPP の Apache と MySQL を起動します。
@@ -53,10 +56,10 @@
 
 ## 今後の展望  
 
-###1  
+### 1  
 Laravel へ移行
 
-###2  
+### 2  
 見た目（CSS / UX）の強化
 
 
